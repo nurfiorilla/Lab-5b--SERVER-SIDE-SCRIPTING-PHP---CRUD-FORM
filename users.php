@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Page</title>
+</head>
+<body>
+    <form action="insert.php" method="post">
+        <label for="matric">Matric:</label>
+        <input type="text" name="matric" id="matric" required><br>
+
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name" required><br>
+
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" required><br>
+
+        <label for="role">Role:</label>
+        <select name="role" id="role" required>
+            <option value="">Please select</option>
+            <option value="Admin">Admin</option>
+            <option value="Users">Users</option>
+        </select><br>
+
+        <input type="submit" name="submit" value="Submit">
+    </form>
+</body>
+</html>
