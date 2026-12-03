@@ -1,12 +1,13 @@
 # Lab-5b--SERVER-SIDE-SCRIPTING-PHP---CRUD-FORM
 
+# BIC21203: WEB DEVELOPMENT
 # NUR FIORILLA ORNILLA
-# AI240005
-## Lab 5b: PHP CRUD Form
+# A240005
+# SECTION 5
+
 
 ### Project Description
 This project demonstrates the development of a simple web-based user management system using PHP and MySQL. It allows users to register, log in, view user records, update information, and delete user records.
-
 The project is developed using PHP, HTML, MySQL, and XAMPP.
 
 ### Tasks Completed
@@ -54,7 +55,7 @@ The project is developed using PHP, HTML, MySQL, and XAMPP.
 | `users.php` | Contains user-related database operations, if used. |
 | `style.css` | Provides optional webpage styling. |
 
-### 4. Technologies Used
+### Technologies Used
 - **HTML:** Creates the webpage structure and forms.
 - **PHP:** Handles server-side processing and CRUD operations.
 - **MySQL:** Stores and manages user information.
